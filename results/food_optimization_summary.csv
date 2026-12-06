@@ -1,0 +1,6 @@
+Food_Item,Original_Preparation,Recommended_Preparation,Original_Waste,Optimized_Waste,Original_Shortage,Optimized_Shortage,Cost_Savings
+Dosa,5760,4464,1706,411,42,43,25920
+Idli,7040,5298,2049,385,44,122,17420
+Pongal,4160,2972,1424,271,25,60,21384
+Poori,4800,3579,1532,317,20,26,18315
+Rice,8000,6206,2053,352,100,193,53820

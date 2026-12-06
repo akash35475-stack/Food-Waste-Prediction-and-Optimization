@@ -1,0 +1,6 @@
+Date,Food_Item,Usual_Preparation,Cost_Per_Unit,Predicted_Demand,Recommended_Preparation,Estimated_Waste_Before,Estimated_Waste_After,Estimated_Preparation_Cost,Estimated_Cost_Savings
+2026-12-07,Dosa,180,20.0,143,154,37,11,3080.0,520.0
+2026-12-07,Idli,220,10.0,170,183,50,13,1830.0,370.0
+2026-12-07,Pongal,130,18.0,96,103,34,7,1854.0,486.0
+2026-12-07,Poori,150,15.0,112,120,38,8,1800.0,450.0
+2026-12-07,Rice,250,30.0,210,225,40,15,6750.0,750.0

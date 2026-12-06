@@ -1,0 +1,7 @@
+Metric,Before_Optimization,After_Optimization
+Total Prepared,29760.0,22519.0
+Total Wasted,8764.0,1736.0
+Total Shortage,231.0,444.0
+Waste Cost (INR),164812.0,32263.0
+Combined Cost (INR),179902.0,60283.0
+Demand Fulfillment (%),98.91176332029961,97.90832430395251
